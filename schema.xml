@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-model href="schema.xsd" type="application/xml" schematypens="http://www.w3.org/2001/XMLSchema"?>
+
+<Product>
+    <Mobile>
+        <p-name>Redmi</p-name>
+        <p-price>1000</p-price>
+        <p-description>Best Selling Phone</p-description>
+        <p-quantity>10</p-quantity>
+    </Mobile>
+</Product>
